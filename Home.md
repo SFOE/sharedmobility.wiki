@@ -4,4 +4,4 @@ Welcome to the sharedmobility.ch documentation.
 
 ## Documentation
 
-- [Sharedmobility.ch Map](Sharedmobility.ch-Map) - Vehicle type icon mapping and map integration
+- [Sharedmobility.ch Map](Sharedmobility.ch-Swisstopo-API-&-Map) - Vehicle type icon mapping and map integration
