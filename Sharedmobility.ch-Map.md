@@ -56,22 +56,24 @@ Each symbol has 3 icon sizes for different zoom levels:
 
 ### Available Vehicle Type Icons
 
-| Vehicle Type | Available Icon (50px) | Unavailable Icon (50px) |
-|--------------|----------------------|------------------------|
-| **Bike** | ![Bike](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Bike_50px.png) `Bike_50px.png` | ![Bike0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Bike0_50px.png) `Bike0_50px.png` |
-| **E-Bike** | ![E-Bike](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Bike_50px.png) `E-Bike_50px.png` | ![E-Bike0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Bike0_50px.png) `E-Bike0_50px.png` |
-| **CargoBike** | ![CargoBike](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/CargoBike_50px.png) `CargoBike_50px.png` | ![CargoBike0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/CargoBike0_50px.png) `CargoBike0_50px.png` |
-| **E-CargoBike** | ![E-CargoBike](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-CargoBike_50px.png) `E-CargoBike_50px.png` | ![E-CargoBike0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-CargoBike0_50px.png) `E-CargoBike0_50px.png` |
-| **Scooter** | ![Scooter](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Scooter_50px.png) `Scooter_50px.png` | ![Scooter0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Scooter0_50px.png) `Scooter0_50px.png` |
-| **E-Scooter** | ![E-Scooter](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Scooter_50px.png) `E-Scooter_50px.png` | ![E-Scooter0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Scooter0_50px.png) `E-Scooter0_50px.png` |
-| **Moped** | ![Moped](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Moped_50px.png) `Moped_50px.png` | ![Moped0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Moped0_50px.png) `Moped0_50px.png` |
-| **E-Moped** | ![E-Moped](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Moped_50px.png) `E-Moped_50px.png` | ![E-Moped0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Moped0_50px.png) `E-Moped0_50px.png` |
-| **Car** | ![Car](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Car_50px.png) `Car_50px.png` | ![Car0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Car0_50px.png) `Car0_50px.png` |
-| **E-Car** | ![E-Car](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Car_50px.png) `E-Car_50px.png` | ![E-Car0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Car0_50px.png) `E-Car0_50px.png` |
-| **Taxi** | ![Taxi](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Taxi_50px.png) `Taxi_50px.png` | ![Taxi0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Taxi0_50px.png) `Taxi0_50px.png` |
-| **E-Taxi** | ![E-Taxi](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Taxi_50px.png) `E-Taxi_50px.png` | ![E-Taxi0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Taxi0_50px.png) `E-Taxi0_50px.png` |
-| **Other** | ![Other](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Other_50px.png) `Other_50px.png` | ![Other0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Other0_50px.png) `Other0_50px.png` |
-| **E-Other** | ![E-Other](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Other_50px.png) `E-Other_50px.png` | ![E-Other0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Other0_50px.png) `E-Other0_50px.png` |
+| Vehicle Type | Symbol | Icon URLs |
+|--------------|--------|-----------|
+| **Bike** | `Bike` / `Bike0` | ![Bike](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Bike_50px.png) ![Bike0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Bike0_50px.png) |
+| **E-Bike** | `E-Bike` / `E-Bike0` | ![E-Bike](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Bike_50px.png) ![E-Bike0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Bike0_50px.png) |
+| **CargoBike** | `CargoBike` / `CargoBike0` | ![CargoBike](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/CargoBike_50px.png) ![CargoBike0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/CargoBike0_50px.png) |
+| **E-CargoBike** | `E-CargoBike` / `E-CargoBike0` | ![E-CargoBike](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-CargoBike_50px.png) ![E-CargoBike0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-CargoBike0_50px.png) |
+| **Scooter** | `Scooter` / `Scooter0` | ![Scooter](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Scooter_50px.png) ![Scooter0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Scooter0_50px.png) |
+| **E-Scooter** | `E-Scooter` / `E-Scooter0` | ![E-Scooter](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Scooter_50px.png) ![E-Scooter0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Scooter0_50px.png) |
+| **Moped** | `Moped` / `Moped0` | ![Moped](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Moped_50px.png) ![Moped0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Moped0_50px.png) |
+| **E-Moped** | `E-Moped` / `E-Moped0` | ![E-Moped](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Moped_50px.png) ![E-Moped0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Moped0_50px.png) |
+| **Car** | `Car` / `Car0` | ![Car](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Car_50px.png) ![Car0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Car0_50px.png) |
+| **E-Car** | `E-Car` / `E-Car0` | ![E-Car](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Car_50px.png) ![E-Car0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Car0_50px.png) |
+| **Taxi** | `Taxi` / `Taxi0` | ![Taxi](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Taxi_50px.png) ![Taxi0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Taxi0_50px.png) |
+| **E-Taxi** | `E-Taxi` / `E-Taxi0` | ![E-Taxi](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Taxi_50px.png) ![E-Taxi0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Taxi0_50px.png) |
+| **Other** | `Other` / `Other0` | ![Other](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Other_50px.png) ![Other0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Other0_50px.png) |
+| **E-Other** | `E-Other` / `E-Other0` | ![E-Other](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Other_50px.png) ![E-Other0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Other0_50px.png) |
+
+**Note:** Icons shown above are 50px versions. Each vehicle type also has 40px and 30px versions for different zoom levels.
 
 ### Icon URL Pattern
 
@@ -112,18 +114,21 @@ Example GeoJSON feature from `api.sharedmobility.ch/swisstopo`:
 
 For stations with multiple vehicle types, the Backend-gbfs API selects the symbol based on enum priority (highest priority wins):
 
-**VehicleType Priority (from lowest to highest):**
-1. `OTHER`
-2. `SCOOTER`
-3. `ESCOOTER`
-4. `BIKE`
-5. `EBIKE` ← **Highest priority**
-6. `CARGOBIKE`
-7. `ECARGOBIKE`
-8. `MOPED`
-9. `EMOPED`
-10. `CAR`
-11. `ECAR`
+**VehicleType Priority (lowest to highest):**
+
+| Priority | VehicleType | Notes |
+|----------|-------------|-------|
+| 1 (lowest) | `OTHER` | |
+| 2 | `SCOOTER` | |
+| 3 | `ESCOOTER` | |
+| 4 | `BIKE` | |
+| 5 | `EBIKE` | **← Highest priority** (wins over all others) |
+| 6 | `CARGOBIKE` | |
+| 7 | `ECARGOBIKE` | |
+| 8 | `MOPED` | |
+| 9 | `EMOPED` | |
+| 10 | `CAR` | |
+| 11 (highest) | `ECAR` | |
 
 **Example:**
 - Station has: 5 E-Scooters + 0 E-Bikes
