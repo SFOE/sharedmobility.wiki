@@ -81,40 +81,29 @@ Example GeoJSON feature from `api.sharedmobility.ch/swisstopo`:
 
 ## Multi-Vehicle Type Stations
 
-For stations with multiple vehicle types, the Backend-gbfs API selects the symbol based on enum priority (highest priority wins):
+For stations with multiple vehicle types, the Backend-gbfs API selects the symbol based on enum priority. The priority is determined by the Kotlin enum declaration order in the source code, where the last enum value has the highest priority.
 
 **VehicleType Priority (lowest to highest):**
 
-| Priority | VehicleType | Notes |
-|----------|-------------|-------|
-| 1 (lowest) | `OTHER` | |
-| 2 | `SCOOTER` | |
-| 3 | `ESCOOTER` | |
-| 4 | `BIKE` | |
-| 5 | `EBIKE` | **← Highest priority** (wins over all others) |
-| 6 | `CARGOBIKE` | |
-| 7 | `ECARGOBIKE` | |
-| 8 | `MOPED` | |
-| 9 | `EMOPED` | |
-| 10 | `CAR` | |
-| 11 (highest) | `ECAR` | |
+| Priority | VehicleType |
+|----------|-------------|
+| 1 (lowest) | `OTHER` |
+| 2 | `SCOOTER` |
+| 3 | `ESCOOTER` |
+| 4 | `BIKE` |
+| 5 | `EBIKE` |
+| 6 | `CARGOBIKE` |
+| 7 | `ECARGOBIKE` |
+| 8 | `MOPED` |
+| 9 | `EMOPED` |
+| 10 | `CAR` |
+| 11 (highest) | `ECAR` |
+
+**Implementation:** The code uses `maxOf { it }` on the VehicleType enum, selecting the enum with the highest ordinal value.
+
+**Important:** The current implementation does NOT filter by `count > 0`. If a station has 0 E-Cars and 5 E-Bikes, the symbol will be "E-Car0" (gray icon indicating no vehicles), not "E-Bike".
 
 **Example:**
-- Station has: 5 E-Scooters + 0 E-Bikes
-- Symbol selected: `E-Bike` (because `EBIKE` enum has higher priority than `ESCOOTER`)
-- **Issue:** This causes incorrect categorization (see [Issue #30](https://github.com/SFOE/sharedmobility/issues/30))
-
-**Correct behavior should filter by count > 0 before selecting priority.**
-
-## Technical References
-
-- **Vector Style Config:** `https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bfe.shared-mobility/vectorStyle`
-- **GeoJSON Data:** `https://api.sharedmobility.ch/swisstopo?lang=de`
-- **Icon Base URL:** `https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/`
-- **Backend-gbfs Repository:** [Backend-gbfs](https://github.com/SFOE/sharedmobility) (private)
-- **geo.admin.ch Backend:** [mf-chsdi3](https://github.com/geoadmin/mf-chsdi3) (vector style definitions)
-
-## Related Issues
-
-- [Issue #29: MyBuxi displayed as carsharing instead of on-demand transit](https://github.com/SFOE/sharedmobility/issues/29)
-- [Issue #30: Voi stations incorrectly categorized as E-Bike stations](https://github.com/SFOE/sharedmobility/issues/30)
+- Station has: 5 E-Scooters + 0 E-Cars
+- Symbol selected: `E-Car0` (because `ECAR` has higher priority than `ESCOOTER`, even with 0 count)
+- Icon displayed: Gray E-Car icon with "0" suffix
