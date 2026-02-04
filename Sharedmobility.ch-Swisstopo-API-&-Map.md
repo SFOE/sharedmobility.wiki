@@ -2,7 +2,7 @@ This page documents the vehicle type icon mapping used on the sharedmobility.ch 
 
 ## Overview
 
-The sharedmobility.ch API provides GeoJSON data with a `symbol` property that maps to vehicle type icons. The actual icon images are hosted on `data.geo.admin.ch` and rendered on the map based on zoom level.
+The api.sharedmobility.ch/swisstopo API provides GeoJSON data with a `symbol` property that maps to vehicle type icons. The actual icon images are hosted on `data.geo.admin.ch` and rendered on the map based on zoom level.
 
 ## Data Flow
 
@@ -31,8 +31,6 @@ The Backend-gbfs API maps GBFS `form_factor` and `propulsion_type` to internal v
 | - | - | `E-Taxi` / `E-Taxi0` | Electric taxi (not commonly used) | ![E-Taxi](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Taxi_50px.png) ![E-Taxi0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Taxi0_50px.png) |
 | `other` | `human` | `Other` / `Other0` | Other vehicle type | ![Other](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Other_50px.png) ![Other0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/Other0_50px.png) |
 | `other` | `electric` | `E-Other` / `E-Other0` | Electric other vehicle type | ![E-Other](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Other_50px.png) ![E-Other0](https://data.geo.admin.ch/ch.bfe.shared-mobility/icons/E-Other0_50px.png) |
-
-**Note:** Icons shown above are 50px versions. Each vehicle type also has 40px and 30px versions for different zoom levels.
 
 ## Icon Sizes and Zoom Levels
 
@@ -100,8 +98,6 @@ For stations with multiple vehicle types, the Backend-gbfs API selects the symbo
 | 11 (highest) | `ECAR` |
 
 **Implementation:** The code uses `maxOf { it }` on the VehicleType enum, selecting the enum with the highest ordinal value.
-
-**Important:** The current implementation does NOT filter by `count > 0`. If a station has 0 E-Cars and 5 E-Bikes, the symbol will be "E-Car0" (gray icon indicating no vehicles), not "E-Bike".
 
 **Example:**
 - Station has: 5 E-Scooters + 0 E-Cars
